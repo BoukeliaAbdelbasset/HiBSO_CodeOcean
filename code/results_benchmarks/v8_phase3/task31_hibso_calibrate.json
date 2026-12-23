@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "git_sha": "942aa8d",
+    "cli": "scripts/run_v8_phase3_calibrate.py",
+    "elapsed_s": 470.3220040870365
+  },
+  "smooth_null": [
+    {
+      "method": "SpaSEG_raw",
+      "R": 20,
+      "hits": 0,
+      "hallucination_rate": 0.0,
+      "cp95_lo": 0.0,
+      "cp95_hi": 0.16843347098308548
+    },
+    {
+      "method": "SpaSEG_cal",
+      "R": 20,
+      "hits": 0,
+      "hallucination_rate": 0.0,
+      "cp95_lo": 0.0,
+      "cp95_hi": 0.16843347098308548
+    },
+    {
+      "method": "DiST_raw",
+      "R": 20,
+      "hits": 20,
+      "hallucination_rate": 1.0,
+      "cp95_lo": 0.8315665290169145,
+      "cp95_hi": 1.0
+    },
+    {
+      "method": "DiST_cal",
+      "R": 20,
+      "hits": 0,
+      "hallucination_rate": 0.0,
+      "cp95_lo": 0.0,
+      "cp95_hi": 0.16843347098308548
+    },
+    {
+      "method": "StarTrail_raw",
+      "R": 20,
+      "hits": 20,
+      "hallucination_rate": 1.0,
+      "cp95_lo": 0.8315665290169145,
+      "cp95_hi": 1.0
+    },
+    {
+      "method": "StarTrail_cal",
+      "R": 20,
+      "hits": 0,
+      "hallucination_rate": 0.0,
+      "cp95_lo": 0.0,
+      "cp95_hi": 0.16843347098308548
+    }
+  ],
+  "pareto": [
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08890925756186985,
+      "f1_1p0ell": 0.6079558609175424,
+      "hd95_ell": 4.140602401141272,
+      "hom_far": 0.030303030303030304,
+      "cav_far": 0.05343511450381679,
+      "wall_s": 6.603523162077181
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.1008249312557287,
+      "f1_1p0ell": 0.598934364581022,
+      "hd95_ell": 9.952529580557787,
+      "hom_far": 0.045454545454545456,
+      "cav_far": 0.12213740458015267,
+      "wall_s": 6.603523162077181
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 6.603523162077181
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.07241063244729606,
+      "f1_1p0ell": 0.5597438355326222,
+      "hd95_ell": 3.4595316070137345,
+      "hom_far": 0.0,
+      "cav_far": 0.11450381679389313,
+      "wall_s": 1.1064423789503053
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.02841429880843263,
+      "f1_1p0ell": 0.3489495956130905,
+      "hd95_ell": 5.203611576313778,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 4.0392357259988785
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "DiST_raw",
+      "flagged_frac": 0.04949587534372136,
+      "f1_1p0ell": 0.5073820502072564,
+      "hd95_ell": 5.6366082332117236,
+      "hom_far": 0.0,
+      "cav_far": 0.1450381679389313,
+      "wall_s": 0.22791860590223223
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.015582034830430797,
+      "f1_1p0ell": 0.2546628407460545,
+      "hd95_ell": 7.77648954571209,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 3.3405352478148416
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08065994500458296,
+      "f1_1p0ell": 0.4886621591935366,
+      "hd95_ell": 4.884001329758722,
+      "hom_far": 0.015151515151515152,
+      "cav_far": 0.030534351145038167,
+      "wall_s": 14.7605300929863
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "slide": "BRCA1_full",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.04674610449129239,
+      "f1_1p0ell": 0.34250489399808404,
+      "hd95_ell": 5.973092979186372,
+      "hom_far": 0.015151515151515152,
+      "cav_far": 0.0,
+      "wall_s": 17.69309695099946
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08115358819584172,
+      "f1_1p0ell": 0.19643064086220885,
+      "hd95_ell": 16.439986011894664,
+      "hom_far": 0.08172871202396234,
+      "cav_far": 0.09803921568627451,
+      "wall_s": 13.066763464012183
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 13.066763464012183
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 13.066763464012183
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.08819584171696848,
+      "f1_1p0ell": 0.36708701012513223,
+      "hd95_ell": 27.40297077036785,
+      "hom_far": 0.06760804450149764,
+      "cav_far": 0.08932461873638345,
+      "wall_s": 0.27992774301674217
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.02079141515761234,
+      "f1_1p0ell": 0.3061030884368082,
+      "hd95_ell": 23.09126837102094,
+      "hom_far": 0.012836970474967908,
+      "cav_far": 0.0,
+      "wall_s": 2.301503073074855
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "DiST_raw",
+      "flagged_frac": 0.2112676056338028,
+      "f1_1p0ell": 0.23302421111595195,
+      "hd95_ell": 28.30959394880342,
+      "hom_far": 0.20753102267864784,
+      "cav_far": 0.1895424836601307,
+      "wall_s": 0.12887984898407012
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.03755868544600939,
+      "f1_1p0ell": 0.20518889394629042,
+      "hd95_ell": 18.03898276857159,
+      "hom_far": 0.03337612323491656,
+      "cav_far": 0.0,
+      "wall_s": 2.138820298947394
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.0801475519785379,
+      "f1_1p0ell": 0.27630464358138457,
+      "hd95_ell": 15.700307915588299,
+      "hom_far": 0.07145913564398802,
+      "cav_far": 0.12636165577342048,
+      "wall_s": 24.927131132921204
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T0_5",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.03755868544600939,
+      "f1_1p0ell": 0.22956521739130434,
+      "hd95_ell": 14.768274561208221,
+      "hom_far": 0.0329482242190843,
+      "cav_far": 0.004357298474945534,
+      "wall_s": 26.991751266876236
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08594449418084155,
+      "f1_1p0ell": 0.2823093412782037,
+      "hd95_ell": 16.592913575837123,
+      "hom_far": 0.07464749792645839,
+      "cav_far": 0.09785714285714285,
+      "wall_s": 21.177894629072398
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 21.177894629072398
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 21.177894629072398
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.09198746642793196,
+      "f1_1p0ell": 0.1729424929878359,
+      "hd95_ell": 19.337869038595002,
+      "hom_far": 0.08238871993364667,
+      "cav_far": 0.10714285714285714,
+      "wall_s": 0.2931003470439464
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.022157564905998208,
+      "f1_1p0ell": 0.15464001965762963,
+      "hd95_ell": 27.641570427838356,
+      "hom_far": 0.01990599944705557,
+      "cav_far": 0.0,
+      "wall_s": 2.6927768640452996
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "DiST_raw",
+      "flagged_frac": 0.10474485228290063,
+      "f1_1p0ell": 0.26275330792757723,
+      "hd95_ell": 18.40206207990624,
+      "hom_far": 0.09704174730439591,
+      "cav_far": 0.12571428571428572,
+      "wall_s": 0.17613456002436578
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.023500447627573858,
+      "f1_1p0ell": 0.25329815303430075,
+      "hd95_ell": 15.36212536446806,
+      "hom_far": 0.018800110588885817,
+      "cav_far": 0.004285714285714286,
+      "wall_s": 2.560339204967022
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.0801253357206804,
+      "f1_1p0ell": 0.28300715792957926,
+      "hd95_ell": 16.050941060072248,
+      "hom_far": 0.07215924799557645,
+      "cav_far": 0.08785714285714286,
+      "wall_s": 35.99053864495363
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T1_5",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.03670546105640107,
+      "f1_1p0ell": 0.14318323303589955,
+      "hd95_ell": 16.590352223154706,
+      "hom_far": 0.03649433231960188,
+      "cav_far": 0.005714285714285714,
+      "wall_s": 38.38423767697532
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08719898605830165,
+      "f1_1p0ell": 0.26009293007985307,
+      "hd95_ell": 27.4519822821357,
+      "hom_far": 0.0791009924109749,
+      "cav_far": 0.10984848484848485,
+      "wall_s": 19.359648102079518
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 19.359648102079518
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 19.359648102079518
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.11457541191381496,
+      "f1_1p0ell": 0.17234534889700212,
+      "hd95_ell": 30.872611814281615,
+      "hom_far": 0.10945709281961472,
+      "cav_far": 0.14015151515151514,
+      "wall_s": 0.28597556392196566
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.03244613434727503,
+      "f1_1p0ell": 0.1672969464356268,
+      "hd95_ell": 32.12190884832744,
+      "hom_far": 0.028021015761821366,
+      "cav_far": 0.0,
+      "wall_s": 3.0606869669863954
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "DiST_raw",
+      "flagged_frac": 0.15183776932826362,
+      "f1_1p0ell": 0.1926735478648047,
+      "hd95_ell": 28.313305597056985,
+      "hom_far": 0.14623467600700527,
+      "cav_far": 0.11742424242424243,
+      "wall_s": 0.16209486895240843
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.04131812420785805,
+      "f1_1p0ell": 0.262946994674106,
+      "hd95_ell": 28.106641601936058,
+      "hom_far": 0.034442498540572096,
+      "cav_far": 0.0,
+      "wall_s": 2.9321013810113072
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08010139416983524,
+      "f1_1p0ell": 0.3134700341002133,
+      "hd95_ell": 27.336725518401895,
+      "hom_far": 0.06071220081727963,
+      "cav_far": 0.07196969696969698,
+      "wall_s": 31.368777191033587
+    },
+    {
+      "cohort": "CRC_P2",
+      "slide": "CRC_P2_T2_5",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.04081115335868188,
+      "f1_1p0ell": 0.27469780968826685,
+      "hd95_ell": 25.727830860473937,
+      "hom_far": 0.030939871570344425,
+      "cav_far": 0.0,
+      "wall_s": 34.14997511997353
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08348103509393832,
+      "f1_1p0ell": 0.5834385583238858,
+      "hd95_ell": 3.3027590588397846,
+      "hom_far": 0.044132397191574725,
+      "cav_far": 0.07090909090909091,
+      "wall_s": 28.437134110950865
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.004253810705423609,
+      "f1_1p0ell": 0.014271273116489269,
+      "hd95_ell": 37.50445615111309,
+      "hom_far": 0.0050150451354062184,
+      "cav_far": 0.0,
+      "wall_s": 28.437134110950865
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 28.437134110950865
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.11183977313009572,
+      "f1_1p0ell": 0.500372914312188,
+      "hd95_ell": 8.36549155612035,
+      "hom_far": 0.08525576730190572,
+      "cav_far": 0.1318181818181818,
+      "wall_s": 0.3079427760094404
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.08507621410847217,
+      "f1_1p0ell": 0.4393631920427587,
+      "hd95_ell": 8.98335392114621,
+      "hom_far": 0.07622868605817452,
+      "cav_far": 0.056363636363636366,
+      "wall_s": 3.6518277369905263
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "DiST_raw",
+      "flagged_frac": 0.13098192130450195,
+      "f1_1p0ell": 0.45108174049791283,
+      "hd95_ell": 9.395602639941218,
+      "hom_far": 0.11835506519558676,
+      "cav_far": 0.15545454545454546,
+      "wall_s": 0.20484694803599268
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.08950726692662177,
+      "f1_1p0ell": 0.4135530282566916,
+      "hd95_ell": 9.471572151230857,
+      "hom_far": 0.08425275827482448,
+      "cav_far": 0.06545454545454546,
+      "wall_s": 3.465325157972984
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08011343495214462,
+      "f1_1p0ell": 0.35574793112535497,
+      "hd95_ell": 7.467785786661096,
+      "hom_far": 0.1123370110330993,
+      "cav_far": 0.07545454545454545,
+      "wall_s": 39.6550304510165
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV1",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.07426444523218717,
+      "f1_1p0ell": 0.3289898312163675,
+      "hd95_ell": 7.825268300535427,
+      "hom_far": 0.11033099297893681,
+      "cav_far": 0.06181818181818182,
+      "wall_s": 42.80579075810965
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08445015604920139,
+      "f1_1p0ell": 0.41054087975982023,
+      "hd95_ell": 5.257010113278071,
+      "hom_far": 0.14606741573033707,
+      "cav_far": 0.04561717352415027,
+      "wall_s": 23.94035264197737
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 23.94035264197737
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0,
+      "wall_s": 23.94035264197737
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.13860840829814577,
+      "f1_1p0ell": 0.5139305969934717,
+      "hd95_ell": 6.225343835081251,
+      "hom_far": 0.13804173354735153,
+      "cav_far": 0.10107334525939177,
+      "wall_s": 0.28603094606660306
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.04461171286946943,
+      "f1_1p0ell": 0.2062225389887138,
+      "hd95_ell": 8.473983833063775,
+      "hom_far": 0.0738362760834671,
+      "cav_far": 0.0017889087656529517,
+      "wall_s": 2.9051055191084743
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "DiST_raw",
+      "flagged_frac": 0.16412704240866532,
+      "f1_1p0ell": 0.5927480627065206,
+      "hd95_ell": 5.747196897385909,
+      "hom_far": 0.04654895666131621,
+      "cav_far": 0.17173524150268335,
+      "wall_s": 0.186333367950283
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.038920506700936296,
+      "f1_1p0ell": 0.27293613110736714,
+      "hd95_ell": 7.434691911103146,
+      "hom_far": 0.019261637239165328,
+      "cav_far": 0.0008944543828264759,
+      "wall_s": 2.7925028459867463
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.0800440609509822,
+      "f1_1p0ell": 0.3240276454562169,
+      "hd95_ell": 6.955988183453197,
+      "hom_far": 0.1187800963081862,
+      "cav_far": 0.04114490161001789,
+      "wall_s": 36.1206011720933
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "slide": "Xenium_FOV2",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.05470901413622177,
+      "f1_1p0ell": 0.24001937380833094,
+      "hd95_ell": 9.08986532702213,
+      "hom_far": 0.08667736757624397,
+      "cav_far": 0.0017889087656529517,
+      "wall_s": 38.731683313148096
+    }
+  ],
+  "isolated_rss": [
+    {
+      "dataset": "BRCA1_full",
+      "method": "SpaSEG",
+      "peak_rss_mb": 2497.33203125
+    },
+    {
+      "dataset": "BRCA1_full",
+      "method": "DiST",
+      "peak_rss_mb": 2497.1953125
+    },
+    {
+      "dataset": "BRCA1_full",
+      "method": "HiBSO_Calibrate",
+      "peak_rss_mb": 2497.2265625
+    },
+    {
+      "dataset": "BRCA1_full",
+      "method": "HiBSO_V8_ADMM",
+      "peak_rss_mb": 2497.28125
+    }
+  ],
+  "sigdots": [
+    {
+      "dataset": "BRCA1_full",
+      "status": "error",
+      "error": " available (required by /bin/bash)\nWarning message:\ndid not converge in 10 iterations \nError in sigdots_prepare(expr = t(Y), coords = coords, genes = NULL, scale = FALSE) : \n  unused arguments (expr = t(Y), coords = coords, genes = NULL)\nExecution halted\nCommand exited with non-zero status 1\n202684\n",
+      "wall_s": 0.6584493580739945
+    },
+    {
+      "dataset": "DLPFC_151673",
+      "status": "error",
+      "error": " available (required by /bin/bash)\nWarning message:\ndid not converge in 10 iterations \nError in sigdots_prepare(expr = t(Y), coords = coords, genes = NULL, scale = FALSE) : \n  unused arguments (expr = t(Y), coords = coords, genes = NULL)\nExecution halted\nCommand exited with non-zero status 1\n202520\n",
+      "wall_s": 0.6476262799696997
+    }
+  ]
+}

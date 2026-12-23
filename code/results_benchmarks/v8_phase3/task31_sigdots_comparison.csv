@@ -1,0 +1,3 @@
+dataset,status,version,n_pts,k_init,n_domains_final,flagged_frac,f1_1p0ell,hd95_ell,hom_far,cav_far,wall_s,peak_rss_mb
+BRCA1_full,ok,0.3.1,3786,8,1,0.0,0.0,,0.0,0.0,3.2662953271064907,262.9765625
+DLPFC_151673,ok,0.3.1,3594,7,1,0.0,0.0,,0.0,0.0,3.0205461559817195,261.53515625

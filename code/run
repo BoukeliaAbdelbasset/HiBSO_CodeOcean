@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Auto-detect Code Ocean paths (/code, /data, /results) with local fallback
+if [ -d "/code" ] && [ -d "/data" ] && [ -d "/results" ]; then
+  CODE_DIR="/code"
+  DATA_DIR="/data"
+  RESULTS_DIR="/results"
+else
+  SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+  CODE_DIR="$SCRIPT_DIR"
+  ROOT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+  DATA_DIR="${HIBSO_DATA_DIR:-$ROOT_DIR/data}"
+  RESULTS_DIR="${HIBSO_RESULTS_DIR:-$ROOT_DIR/results}"
+fi
+
+export PYTHONPATH="${CODE_DIR}${PYTHONPATH:+:$PYTHONPATH}"
+export OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export MPLBACKEND=Agg
+export PYTHONDONTWRITEBYTECODE=1
+
+mkdir -p "$RESULTS_DIR/case_reports"
+cd "$CODE_DIR"
+
+echo "=== HiBSO Offline Reproducible Run ==="
+echo "CODE_DIR:    $CODE_DIR"
+echo "DATA_DIR:    $DATA_DIR"
+echo "RESULTS_DIR: $RESULTS_DIR"
+
+echo "[1/5] Running 3-cavity operator smoke test..."
+python3 scripts/run_smoke_test.py 2>&1 | tee "$RESULTS_DIR/smoke_test.log"
+
+echo "[2/5] Running offline pytest suite..."
+python3 -m pytest tests/ -q 2>&1 | tee "$RESULTS_DIR/pytest.log"
+
+echo "[3/5] Running synthetic 3-cavity step & smooth-null benchmark..."
+python3 - <<PY
+import json
+from pathlib import Path
+import numpy as np
+import pandas as pd
+
+data_npz = Path("${DATA_DIR}") / "sample_synthetic_3cavity.npz"
+out_tmp = Path("${RESULTS_DIR}") / "_inputs"
+out_tmp.mkdir(parents=True, exist_ok=True)
+d = np.load(data_npz, allow_pickle=True)
+xy = d["xy"]
+ids = [f"P{i:04d}" for i in range(len(xy))]
+pd.DataFrame({"barcode": ids, "x": xy[:, 0], "y": xy[:, 1]}).to_csv(out_tmp / "syn_coords.csv", index=False)
+pd.DataFrame(d["Y_step"], columns=["Ch1", "Ch2", "Ch3", "Ch4"]).assign(barcode=ids).to_csv(out_tmp / "syn_step_expr.csv", index=False)
+pd.DataFrame(d["Y_null"], columns=["Ch1", "Ch2", "Ch3", "Ch4"]).assign(barcode=ids).to_csv(out_tmp / "syn_null_expr.csv", index=False)
+pd.DataFrame({"barcode": ids, "label": d["labels_step"].astype(str)}).to_csv(out_tmp / "syn_step_ann.csv", index=False)
+(out_tmp / "syn_cavities.json").write_text(json.dumps([h.tolist() for h in d["holes"]]), encoding="utf-8")
+print(f"Prepared synthetic inputs: N={len(xy)}, holes={len(d['holes'])}")
+PY
+
+python3 scripts/hibso_run_case.py \
+  --sample-id Synthetic_3Cavity_Step \
+  --coords "$RESULTS_DIR/_inputs/syn_coords.csv" \
+  --expr "$RESULTS_DIR/_inputs/syn_step_expr.csv" \
+  --annotations "$RESULTS_DIR/_inputs/syn_step_ann.csv" \
+  --cavities-json "$RESULTS_DIR/_inputs/syn_cavities.json" \
+  --out-dir "$RESULTS_DIR/case_reports" \
+  --B 99 --seed 42
+
+python3 scripts/hibso_run_case.py \
+  --sample-id Synthetic_3Cavity_Null \
+  --coords "$RESULTS_DIR/_inputs/syn_coords.csv" \
+  --expr "$RESULTS_DIR/_inputs/syn_null_expr.csv" \
+  --cavities-json "$RESULTS_DIR/_inputs/syn_cavities.json" \
+  --out-dir "$RESULTS_DIR/case_reports" \
+  --B 99 --seed 42
+
+echo "[4/5] Running public 10x Visium BRCA1 sample..."
+BRCA_DIR="$DATA_DIR/sample_visium_brca1"
+if [ -f "$BRCA_DIR/brca1_filtered_feature_bc_matrix.h5" ]; then
+  python3 scripts/hibso_run_case.py \
+    --sample-id Visium_BRCA1 \
+    --visium-h5 "$BRCA_DIR/brca1_filtered_feature_bc_matrix.h5" \
+    --positions "$BRCA_DIR/tissue_positions_list.csv" \
+    --annotations "$BRCA_DIR/brca1_metadata.tsv" \
+    --out-dir "$RESULTS_DIR/case_reports" \
+    --B 199 --seed 42
+fi
+
+echo "[5/5] Building consolidated /results/HiBSO_Execution_Report.pdf & SHA-256 manifest..."
+python3 scripts/build_pdf_report.py \
+  --results-dir "$RESULTS_DIR" \
+  --out-pdf "$RESULTS_DIR/HiBSO_Execution_Report.pdf"
+
+rm -rf "$RESULTS_DIR/_inputs"
+echo "=== Done! Primary report: $RESULTS_DIR/HiBSO_Execution_Report.pdf ==="
+

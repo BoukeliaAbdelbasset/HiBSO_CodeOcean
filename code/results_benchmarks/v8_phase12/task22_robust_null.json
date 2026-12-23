@@ -1,0 +1,94 @@
+{
+  "summary": [
+    {
+      "mode": "heavy_t3",
+      "arm": "V7_baseline",
+      "R": 100,
+      "B": 199,
+      "rate": 0.18,
+      "cp95": [
+        0.11031122915371105,
+        0.2694770859669012
+      ],
+      "k": 18,
+      "mean_nu_hat_finite": null,
+      "mean_nugget_frac": 0.04706860579413058,
+      "mean_off_bdy_fpr": 0.0
+    },
+    {
+      "mode": "heavy_t3",
+      "arm": "V8_robust",
+      "R": 100,
+      "B": 199,
+      "rate": 0.03,
+      "cp95": [
+        0.006229971538306229,
+        0.08517605297428028
+      ],
+      "k": 3,
+      "mean_nu_hat_finite": 2.2044095646813298,
+      "mean_nugget_frac": 0.11032501806338584,
+      "mean_off_bdy_fpr": 0.0
+    },
+    {
+      "mode": "extreme_snr",
+      "arm": "V7_baseline",
+      "R": 40,
+      "B": 199,
+      "rate": 0.575,
+      "cp95": [
+        0.4089005804269633,
+        0.729570968731163
+      ],
+      "k": 23,
+      "mean_nu_hat_finite": null,
+      "mean_nugget_frac": 0.0,
+      "mean_off_bdy_fpr": 0.00010121457489878542
+    },
+    {
+      "mode": "extreme_snr",
+      "arm": "V8_robust",
+      "R": 40,
+      "B": 199,
+      "rate": 0.9,
+      "cp95": [
+        0.7633626001240518,
+        0.9720745847057807
+      ],
+      "k": 36,
+      "mean_nu_hat_finite": 2.698616635571807,
+      "mean_nugget_frac": 0.0064538717313728875,
+      "mean_off_bdy_fpr": 0.00010121457489878542
+    },
+    {
+      "mode": "anisotropic_gp",
+      "arm": "V7_baseline",
+      "R": 100,
+      "B": 199,
+      "rate": 0.0,
+      "cp95": [
+        0.0,
+        0.03621669264519054
+      ],
+      "k": 0,
+      "mean_nu_hat_finite": null,
+      "mean_nugget_frac": 0.0014360331589018654,
+      "mean_off_bdy_fpr": 0.0
+    },
+    {
+      "mode": "anisotropic_gp",
+      "arm": "V8_robust",
+      "R": 100,
+      "B": 199,
+      "rate": 0.02,
+      "cp95": [
+        0.0024313368239247935,
+        0.07038393247107005
+      ],
+      "k": 2,
+      "mean_nu_hat_finite": 7.721844378358878,
+      "mean_nugget_frac": 0.01216092556546371,
+      "mean_off_bdy_fpr": 0.0
+    }
+  ]
+}

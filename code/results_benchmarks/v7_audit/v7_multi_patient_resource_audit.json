@@ -1,0 +1,45 @@
+{
+  "zenodo_18917100": {
+    "url": "https://zenodo.org/api/records/18917100",
+    "http_status": 200,
+    "accessible": true
+  },
+  "zenodo_her2st_4751624": {
+    "url": "https://zenodo.org/api/records/4751624",
+    "accessible": false,
+    "error": "The read operation timed out"
+  },
+  "GSE210616": {
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210616",
+    "http_status": 200,
+    "accessible": true
+  },
+  "GSE351850": {
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE351850",
+    "http_status": 200,
+    "accessible": true
+  },
+  "S-BIAD3080": {
+    "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-BIAD3080",
+    "http_status": 200,
+    "accessible": true,
+    "note": "{\n  \"accno\" : \"S-BIAD3080\",\n  \"attributes\" : [ {\n    \"name\" : \"Template\",\n    \"value\" : \"BioImages.v5\"\n  }, {\n    \"name\" : \"Title\",\n    \"value\" : \"High-resolution imaging of primary human breast cancer and matched lymph nodes for spatial transcriptom"
+  },
+  "S-BIAD1900": {
+    "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-BIAD1900",
+    "http_status": 200,
+    "accessible": true
+  },
+  "STHELAR_20x": {
+    "url": "https://huggingface.co/api/datasets/FelicieGS/STHELAR_20x",
+    "http_status": 200,
+    "accessible": true,
+    "label_provenance": "Tangram-transferred reference atlas cell types + clustering (NOT independent expert pathology ground truth)"
+  },
+  "STHELAR_40x": {
+    "url": "https://huggingface.co/api/datasets/FelicieGS/STHELAR_40x",
+    "http_status": 200,
+    "accessible": true,
+    "label_provenance": "Tangram-transferred reference atlas cell types + clustering (NOT independent expert pathology ground truth)"
+  }
+}

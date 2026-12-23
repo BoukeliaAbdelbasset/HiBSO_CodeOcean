@@ -1,0 +1,177 @@
+{
+  "equivalence": [
+    {
+      "slide": "syn_0",
+      "spearman_mean": 0.9993053599891164,
+      "pearson_mean": 0.9994337315146862,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_1",
+      "spearman_mean": 0.9993484559931032,
+      "pearson_mean": 0.9992927246108104,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_2",
+      "spearman_mean": 0.9994626298518723,
+      "pearson_mean": 0.9995517064245212,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_3",
+      "spearman_mean": 0.9978991506780431,
+      "pearson_mean": 0.9982195246253209,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_4",
+      "spearman_mean": 0.9983322313719858,
+      "pearson_mean": 0.9983401366716915,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_5",
+      "spearman_mean": 0.9996758095012852,
+      "pearson_mean": 0.9997446120210498,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_6",
+      "spearman_mean": 0.9987764005707076,
+      "pearson_mean": 0.9986787947025156,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_7",
+      "spearman_mean": 0.9989396010762143,
+      "pearson_mean": 0.9993037910628854,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_8",
+      "spearman_mean": 0.9979786392625444,
+      "pearson_mean": 0.9980661116987575,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "syn_9",
+      "spearman_mean": 0.9995186115251078,
+      "pearson_mean": 0.9996418788021385,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    },
+    {
+      "slide": "BRCA1_full",
+      "spearman_mean": 0.9992528636563649,
+      "pearson_mean": 0.9992607187563033,
+      "f1_admm": 0.46757460202166934,
+      "f1_irls": 0.460355141961827,
+      "f1_diff": 0.007219460059842364,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm"
+    }
+  ],
+  "speed_rss": [
+    {
+      "null_splines_s": 7.361900713993236,
+      "backend": "superlu-irls",
+      "mode": "v7_irls",
+      "dataset": "BRCA1_full",
+      "B": 99,
+      "peak_rss_mb": 2462.4921875
+    },
+    {
+      "null_splines_s": 1.3425634850282222,
+      "total_s": 1.4333113390021026,
+      "factor_s": 0.0028608370339497924,
+      "batch_admm_s": 1.3397026479942724,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm",
+      "iters": 20,
+      "mode": "v8_admm",
+      "dataset": "BRCA1_full",
+      "B": 99,
+      "peak_rss_mb": 2463.71875,
+      "speedup_vs_v7_99": 5.483465620874145
+    },
+    {
+      "null_splines_s": 7.694355523912236,
+      "total_s": 7.793436852982268,
+      "factor_s": 0.0029250059742480516,
+      "batch_admm_s": 7.691430517937988,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm",
+      "iters": 20,
+      "mode": "v8_admm",
+      "dataset": "BRCA1_full",
+      "B": 499,
+      "peak_rss_mb": 2462.46484375,
+      "faster_than_v7_99": false
+    },
+    {
+      "null_splines_s": 3.228599661961198,
+      "backend": "superlu-irls",
+      "mode": "v7_irls",
+      "dataset": "CRC_P2_like_3600",
+      "B": 99,
+      "peak_rss_mb": 867.69140625
+    },
+    {
+      "null_splines_s": 1.1667683410923928,
+      "total_s": 1.2217952290084213,
+      "factor_s": 0.002713305060751736,
+      "batch_admm_s": 1.164055036031641,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm",
+      "iters": 20,
+      "mode": "v8_admm",
+      "dataset": "CRC_P2_like_3600",
+      "B": 99,
+      "peak_rss_mb": 963.79296875,
+      "speedup_vs_v7_99": 2.7671299848077853
+    },
+    {
+      "null_splines_s": 6.1810341799864545,
+      "total_s": 6.2354907700791955,
+      "factor_s": 0.0026798599865287542,
+      "batch_admm_s": 6.178354319999926,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm",
+      "iters": 20,
+      "mode": "v8_admm",
+      "dataset": "CRC_P2_like_3600",
+      "B": 499,
+      "peak_rss_mb": 1105.015625,
+      "faster_than_v7_99": false
+    },
+    {
+      "null_splines_s": 3.7754869440104812,
+      "backend": "superlu-irls",
+      "mode": "v7_irls",
+      "dataset": "Xenium_like_3000",
+      "B": 99,
+      "peak_rss_mb": 855.28125
+    },
+    {
+      "null_splines_s": 1.141808931948617,
+      "total_s": 1.1920176011044532,
+      "factor_s": 0.0027023350121453404,
+      "batch_admm_s": 1.1391065969364718,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm",
+      "iters": 20,
+      "mode": "v8_admm",
+      "dataset": "Xenium_like_3000",
+      "B": 99,
+      "peak_rss_mb": 935.640625,
+      "speedup_vs_v7_99": 3.3065838235887814
+    },
+    {
+      "null_splines_s": 6.246382829034701,
+      "total_s": 6.296943377004936,
+      "factor_s": 0.0026580840349197388,
+      "batch_admm_s": 6.243724744999781,
+      "backend": "superlu-symmetric-mmd-ata-fallback-cached-admm",
+      "iters": 20,
+      "mode": "v8_admm",
+      "dataset": "Xenium_like_3000",
+      "B": 499,
+      "peak_rss_mb": 1088.14453125,
+      "faster_than_v7_99": false
+    }
+  ]
+}

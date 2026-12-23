@@ -1,0 +1,100 @@
+{
+  "n_cal": 520,
+  "alpha_fa": 0.05,
+  "tau_fa": 2.0660739459479682,
+  "indomain_fa_rate": 0.05416666666666667,
+  "indomain_fa_cp95": [
+    0.029153246959973622,
+    0.09084561379862569
+  ],
+  "lx_half_fa_rate": 0.21666666666666667,
+  "rot_t_rot_auroc": 0.919236111111111,
+  "rot_combined_auroc": 0.9000694444444444,
+  "severe_overall_auroc": 0.9459895833333335,
+  "raw_severe_cfwer": 0.525,
+  "post_abstain_severe_cfwer": 0.4117647058823529,
+  "n_severe_accepted": 51,
+  "n_severe_total": 240,
+  "per_family": [
+    {
+      "family": "anisotropic_gp",
+      "R": 60,
+      "abstain_rate": 0.05,
+      "raw_cfwer": 0.0,
+      "post_abstain_cfwer": 0.0,
+      "auroc_vs_indomain": null
+    },
+    {
+      "family": "uneven_density",
+      "R": 60,
+      "abstain_rate": 0.03333333333333333,
+      "raw_cfwer": 0.0,
+      "post_abstain_cfwer": 0.0,
+      "auroc_vs_indomain": null
+    },
+    {
+      "family": "smooth_field",
+      "R": 60,
+      "abstain_rate": 0.016666666666666666,
+      "raw_cfwer": 0.016666666666666666,
+      "post_abstain_cfwer": 0.01694915254237288,
+      "auroc_vs_indomain": null
+    },
+    {
+      "family": "matern_nu15_aniso",
+      "R": 60,
+      "abstain_rate": 0.11666666666666667,
+      "raw_cfwer": 0.06666666666666667,
+      "post_abstain_cfwer": 0.07547169811320754,
+      "auroc_vs_indomain": null
+    },
+    {
+      "family": "lx_double",
+      "R": 60,
+      "abstain_rate": 0.95,
+      "raw_cfwer": 0.9166666666666666,
+      "post_abstain_cfwer": 1.0,
+      "auroc_vs_indomain": 0.9847916666666666
+    },
+    {
+      "family": "angle_plus45",
+      "R": 60,
+      "abstain_rate": 1.0,
+      "raw_cfwer": 0.5166666666666667,
+      "post_abstain_cfwer": null,
+      "auroc_vs_indomain": 0.996736111111111
+    },
+    {
+      "family": "spatially_varying_aniso",
+      "R": 60,
+      "abstain_rate": 0.45,
+      "raw_cfwer": 0.38333333333333336,
+      "post_abstain_cfwer": 0.3333333333333333,
+      "auroc_vs_indomain": 0.9000694444444444
+    },
+    {
+      "family": "heavy_t3",
+      "R": 60,
+      "abstain_rate": 0.75,
+      "raw_cfwer": 0.2833333333333333,
+      "post_abstain_cfwer": 0.4666666666666667,
+      "auroc_vs_indomain": 0.9023611111111112
+    },
+    {
+      "family": "lx_half",
+      "R": 60,
+      "abstain_rate": 0.21666666666666667,
+      "raw_cfwer": 0.0,
+      "post_abstain_cfwer": 0.0,
+      "auroc_vs_indomain": null
+    },
+    {
+      "family": "nugget_low",
+      "R": 60,
+      "abstain_rate": 0.016666666666666666,
+      "raw_cfwer": 0.0,
+      "post_abstain_cfwer": 0.0,
+      "auroc_vs_indomain": null
+    }
+  ]
+}

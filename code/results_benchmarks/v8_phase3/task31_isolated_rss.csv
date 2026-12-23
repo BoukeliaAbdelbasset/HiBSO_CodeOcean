@@ -1,0 +1,5 @@
+dataset,method,peak_rss_mb
+BRCA1_full,SpaSEG,2497.33203125
+BRCA1_full,DiST,2497.1953125
+BRCA1_full,HiBSO_Calibrate,2497.2265625
+BRCA1_full,HiBSO_V8_ADMM,2497.28125

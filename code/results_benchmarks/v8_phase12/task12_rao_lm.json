@@ -1,0 +1,95 @@
+{
+  "positive_control": {
+    "R": 20,
+    "hits": 20,
+    "power": 1.0,
+    "cp95": [
+      0.8315665290169145,
+      1.0
+    ]
+  },
+  "negative_control": {
+    "R": 100,
+    "hits": 7,
+    "fpr": 0.07,
+    "cp95": [
+      0.028605288907418595,
+      0.13891972845586648
+    ]
+  },
+  "real_cohorts": [
+    {
+      "dataset": "Visium_BRCA1_full",
+      "t_lm_bdy": 0.02712672841883741,
+      "p_lm_bdy": 0.62,
+      "t_lm_ctrl": 0.004215958514672037,
+      "p_lm_ctrl": 0.95,
+      "delta_sure_bdy": 31.95799791988439
+    },
+    {
+      "dataset": "her2st_A1",
+      "t_lm_bdy": 0.30047842314779527,
+      "p_lm_bdy": 0.02,
+      "t_lm_ctrl": 0.03870555600310656,
+      "p_lm_ctrl": 1.0,
+      "delta_sure_bdy": 25.159127734531104
+    },
+    {
+      "dataset": "her2st_B1",
+      "t_lm_bdy": 0.19240248540986626,
+      "p_lm_bdy": 0.38,
+      "t_lm_ctrl": 0.04003313433436455,
+      "p_lm_ctrl": 0.16,
+      "delta_sure_bdy": -36.37631971552317
+    },
+    {
+      "dataset": "her2st_C1",
+      "t_lm_bdy": 0.13473871335600004,
+      "p_lm_bdy": 0.96,
+      "t_lm_ctrl": 0.06594291173236594,
+      "p_lm_ctrl": 1.0,
+      "delta_sure_bdy": -30.789432943667528
+    },
+    {
+      "dataset": "her2st_D1",
+      "t_lm_bdy": 0.20085164412252676,
+      "p_lm_bdy": 0.02,
+      "t_lm_ctrl": 0.16143647568501782,
+      "p_lm_ctrl": 0.04,
+      "delta_sure_bdy": -20.43636194791263
+    },
+    {
+      "dataset": "her2st_E1",
+      "t_lm_bdy": 0.059209678006474434,
+      "p_lm_bdy": 0.98,
+      "t_lm_ctrl": 0.07709433802189491,
+      "p_lm_ctrl": 0.84,
+      "delta_sure_bdy": -62.08117378878795
+    },
+    {
+      "dataset": "her2st_F1",
+      "t_lm_bdy": 0.04393433266083929,
+      "p_lm_bdy": 0.8,
+      "t_lm_ctrl": 0.028568374258327218,
+      "p_lm_ctrl": 1.0,
+      "delta_sure_bdy": -51.36008062915916
+    },
+    {
+      "dataset": "her2st_G2",
+      "t_lm_bdy": 0.07332190866936263,
+      "p_lm_bdy": 0.86,
+      "t_lm_ctrl": 0.028689897597666617,
+      "p_lm_ctrl": 1.0,
+      "delta_sure_bdy": -49.857470516698015
+    },
+    {
+      "dataset": "her2st_H1",
+      "t_lm_bdy": 0.1872610360000257,
+      "p_lm_bdy": 0.04,
+      "t_lm_ctrl": 0.12640506765619527,
+      "p_lm_ctrl": 0.06,
+      "delta_sure_bdy": -43.341098596709315
+    }
+  ],
+  "her2st_wilcoxon_p": 0.0234375
+}

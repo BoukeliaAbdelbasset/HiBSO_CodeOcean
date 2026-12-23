@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "git_sha": "942aa8d",
+    "cli": "scripts/run_v8_phase3_multipath.py",
+    "elapsed_s": 837.4264987920178
+  },
+  "n_type3a_donors": 13,
+  "donor_wilcoxon": [
+    {
+      "pair": "SpaSEG_raw vs HiBSO_Cal(SpaSEG)",
+      "metric": "cav_far",
+      "n_donors": 8,
+      "raw_mean": 0.1768368793575082,
+      "cal_mean": 0.013822175861085174,
+      "delta_mean": -0.163014703496423,
+      "wilcoxon_p_raw": 0.0078125,
+      "wilcoxon_p_holm": 0.046875
+    },
+    {
+      "pair": "SpaSEG_raw vs HiBSO_Cal(SpaSEG)",
+      "metric": "hom_far",
+      "n_donors": 13,
+      "raw_mean": 0.10579677975025037,
+      "cal_mean": 0.0065909674954018165,
+      "delta_mean": -0.09920581225484856,
+      "wilcoxon_p_raw": 0.001953125,
+      "wilcoxon_p_holm": 0.013671875
+    },
+    {
+      "pair": "SpaSEG_raw vs HiBSO_Cal(SpaSEG)",
+      "metric": "f1_1p0ell",
+      "n_donors": 13,
+      "raw_mean": 0.5549745945830948,
+      "cal_mean": 0.13356482464178313,
+      "delta_mean": -0.4214097699413117,
+      "wilcoxon_p_raw": 0.000244140625,
+      "wilcoxon_p_holm": 0.0029296875
+    },
+    {
+      "pair": "SpaSEG_raw vs HiBSO_Cal(SpaSEG)",
+      "metric": "hd95_ell",
+      "n_donors": 6,
+      "raw_mean": 10.686642359065589,
+      "cal_mean": 10.25840090069336,
+      "delta_mean": -0.4282414583722301,
+      "wilcoxon_p_raw": 0.4375,
+      "wilcoxon_p_holm": 1.0
+    },
+    {
+      "pair": "DiST_raw vs HiBSO_Cal(DiST)",
+      "metric": "cav_far",
+      "n_donors": 8,
+      "raw_mean": 0.20600921665516364,
+      "cal_mean": 0.012762234187568156,
+      "delta_mean": -0.19324698246759547,
+      "wilcoxon_p_raw": 0.0078125,
+      "wilcoxon_p_holm": 0.046875
+    },
+    {
+      "pair": "DiST_raw vs HiBSO_Cal(DiST)",
+      "metric": "hom_far",
+      "n_donors": 13,
+      "raw_mean": 0.16641953896635586,
+      "cal_mean": 0.014792101145588356,
+      "delta_mean": -0.1516274378207675,
+      "wilcoxon_p_raw": 0.0009765625,
+      "wilcoxon_p_holm": 0.0087890625
+    },
+    {
+      "pair": "DiST_raw vs HiBSO_Cal(DiST)",
+      "metric": "f1_1p0ell",
+      "n_donors": 13,
+      "raw_mean": 0.5289798661785913,
+      "cal_mean": 0.1346030585076851,
+      "delta_mean": -0.3943768076709062,
+      "wilcoxon_p_raw": 0.000732421875,
+      "wilcoxon_p_holm": 0.00732421875
+    },
+    {
+      "pair": "DiST_raw vs HiBSO_Cal(DiST)",
+      "metric": "hd95_ell",
+      "n_donors": 6,
+      "raw_mean": 11.030261734112079,
+      "cal_mean": 8.664429595028865,
+      "delta_mean": -2.3658321390832113,
+      "wilcoxon_p_raw": 0.8125,
+      "wilcoxon_p_holm": 1.0
+    },
+    {
+      "pair": "StarTrail_raw_top8 vs HiBSO_Cal(StarTrail)",
+      "metric": "cav_far",
+      "n_donors": 8,
+      "raw_mean": 0.09325692702544272,
+      "cal_mean": 0.013909970238095239,
+      "delta_mean": -0.07934695678734748,
+      "wilcoxon_p_raw": 0.015625,
+      "wilcoxon_p_holm": 0.0625
+    },
+    {
+      "pair": "StarTrail_raw_top8 vs HiBSO_Cal(StarTrail)",
+      "metric": "hom_far",
+      "n_donors": 13,
+      "raw_mean": 0.0729589156590912,
+      "cal_mean": 0.01811391200654299,
+      "delta_mean": -0.0548450036525482,
+      "wilcoxon_p_raw": 0.0009765625,
+      "wilcoxon_p_holm": 0.0087890625
+    },
+    {
+      "pair": "StarTrail_raw_top8 vs HiBSO_Cal(StarTrail)",
+      "metric": "f1_1p0ell",
+      "n_donors": 13,
+      "raw_mean": 0.37969385920534565,
+      "cal_mean": 0.11201314199810561,
+      "delta_mean": -0.26768071720724007,
+      "wilcoxon_p_raw": 0.00048828125,
+      "wilcoxon_p_holm": 0.00537109375
+    },
+    {
+      "pair": "StarTrail_raw_top8 vs HiBSO_Cal(StarTrail)",
+      "metric": "hd95_ell",
+      "n_donors": 6,
+      "raw_mean": 10.23800985870369,
+      "cal_mean": 8.82688294472185,
+      "delta_mean": -1.4111269139818399,
+      "wilcoxon_p_raw": 0.625,
+      "wilcoxon_p_holm": 1.0
+    }
+  ],
+  "rao_donor_test": {
+    "n_donors": 13,
+    "bdy_median": 0.08041719793285934,
+    "ctrl_median": 0.0400243497905808,
+    "wilcoxon_p": 0.021484375
+  },
+  "cohort_method_means": [
+    {
+      "cohort": "CRC_P2",
+      "method": "DiST_raw",
+      "flagged_frac": 0.18930545828525264,
+      "f1_1p0ell": 0.17740657297377485,
+      "hd95_ell": 37.913881920084776,
+      "hom_far": 0.18620783759312978,
+      "cav_far": 0.1442270039328863
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.026859389798412653,
+      "f1_1p0ell": 0.1910952877121673,
+      "hd95_ell": 20.19989767777427,
+      "hom_far": 0.02204651345820127,
+      "cav_far": 0.0007142857142857143
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.019616540488892508,
+      "f1_1p0ell": 0.16051860130746204,
+      "hd95_ell": 27.648349592323857,
+      "hom_far": 0.015120767031179972,
+      "cav_far": 0.0012024068886813987
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.028290962841816765,
+      "f1_1p0ell": 0.18108054967553497,
+      "hd95_ell": 16.684848591325594,
+      "hom_far": 0.0236829385550663,
+      "cav_far": 0.0019047619047619048
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_V8_Cont_eBH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08248986394679453,
+      "f1_1p0ell": 0.1970888722932741,
+      "hd95_ell": 31.625213712002846,
+      "hom_far": 0.07794735580880333,
+      "cav_far": 0.09561374718237463
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.09773933090684332,
+      "f1_1p0ell": 0.17809371300249255,
+      "hd95_ell": 37.11228086343605,
+      "hom_far": 0.08956465953281326,
+      "cav_far": 0.11220633034358524
+    },
+    {
+      "cohort": "CRC_P2",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08026424540907874,
+      "f1_1p0ell": 0.20867997588756076,
+      "hd95_ell": 29.70943331766662,
+      "hom_far": 0.07245636276292067,
+      "cav_far": 0.0976866706278471
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "DiST_raw",
+      "flagged_frac": 0.2810052254120696,
+      "f1_1p0ell": 0.5507415009494131,
+      "hd95_ell": 5.952704669351335,
+      "hom_far": 0.21849178885776552,
+      "cav_far": 0.1382063882063882
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.04880636647667386,
+      "f1_1p0ell": 0.20599310437498355,
+      "hd95_ell": 6.5151161184361825,
+      "hom_far": 0.04341693381148245,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.022780485737187828,
+      "f1_1p0ell": 0.12341329273962391,
+      "hd95_ell": 8.973408634439933,
+      "hom_far": 0.02352060346968121,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.03871554906165027,
+      "f1_1p0ell": 0.09600861742527449,
+      "hd95_ell": 9.0903754514882,
+      "hom_far": 0.05544779069181571,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_V8_Cont_eBH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.03431972534426664,
+      "f1_1p0ell": 0.07960661396095918,
+      "hd95_ell": 13.806990438043693,
+      "hom_far": 0.029094786635626178,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08479962617283099,
+      "f1_1p0ell": 0.25451389305317246,
+      "hd95_ell": 7.656782105357284,
+      "hom_far": 0.09203122023124823,
+      "cav_far": 0.08341523341523342
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.09501795452618994,
+      "f1_1p0ell": 0.3434312425563428,
+      "hd95_ell": 7.3042474219729145,
+      "hom_far": 0.08456678238750111,
+      "cav_far": 0.006756756756756757
+    },
+    {
+      "cohort": "DLPFC",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08047657174900957,
+      "f1_1p0ell": 0.17868577257023888,
+      "hd95_ell": 7.91512408009372,
+      "hom_far": 0.10453236309652326,
+      "cav_far": 0.16240786240786242
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "DiST_raw",
+      "flagged_frac": 0.04949587534372136,
+      "f1_1p0ell": 0.5073820502072564,
+      "hd95_ell": 5.6366082332117236,
+      "hom_far": 0.0,
+      "cav_far": 0.1450381679389313
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.017415215398716773,
+      "f1_1p0ell": 0.26647666547915927,
+      "hd95_ell": 7.468365293768424,
+      "hom_far": 0.0,
+      "cav_far": 0.007633587786259542
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.02933088909257562,
+      "f1_1p0ell": 0.3565811432207562,
+      "hd95_ell": 5.275199341232528,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.045829514207149404,
+      "f1_1p0ell": 0.35526381222338255,
+      "hd95_ell": 6.106285355087917,
+      "hom_far": 0.045454545454545456,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_V8_Cont_eBH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.07424381301558204,
+      "f1_1p0ell": 0.5007295802368591,
+      "hd95_ell": 12.55569770816638,
+      "hom_far": 0.030303030303030304,
+      "cav_far": 0.06870229007633588
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.09349220898258478,
+      "f1_1p0ell": 0.6659842228236982,
+      "hd95_ell": 3.896608438700229,
+      "hom_far": 0.045454545454545456,
+      "cav_far": 0.0916030534351145
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.07241063244729606,
+      "f1_1p0ell": 0.5597438355326222,
+      "hd95_ell": 3.4595316070137345,
+      "hom_far": 0.0,
+      "cav_far": 0.11450381679389313
+    },
+    {
+      "cohort": "Visium_BRCA1",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08065994500458296,
+      "f1_1p0ell": 0.46485938212518596,
+      "hd95_ell": 5.0742162268213695,
+      "hom_far": 0.07575757575757576,
+      "cav_far": 0.03816793893129771
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "DiST_raw",
+      "flagged_frac": 0.14755448185658365,
+      "f1_1p0ell": 0.5219149016022167,
+      "hd95_ell": 7.571399768663564,
+      "hom_far": 0.08245201092845149,
+      "cav_far": 0.1635948934786144
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.06576168846166536,
+      "f1_1p0ell": 0.3509327217445174,
+      "hd95_ell": 8.443139157122857,
+      "hom_far": 0.0517571977569949,
+      "cav_far": 0.03317449991868597
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.06548969161564434,
+      "f1_1p0ell": 0.32603459657904255,
+      "hd95_ell": 8.728668877104992,
+      "hom_far": 0.07613611299387729,
+      "cav_far": 0.028174499918685966
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.06539197579693384,
+      "f1_1p0ell": 0.2788911116909002,
+      "hd95_ell": 8.302758461167773,
+      "hom_far": 0.12258042184337925,
+      "cav_far": 0.032265409009595056
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_V8_Cont_eBH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.00239276852180078,
+      "f1_1p0ell": 0.014505968169761272,
+      "hd95_ell": 60.06867716828837,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.08463987702189257,
+      "f1_1p0ell": 0.5037622611972002,
+      "hd95_ell": 4.182935965868376,
+      "hom_far": 0.09851142512610062,
+      "cav_far": 0.058233859164091725
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.12522409071412074,
+      "f1_1p0ell": 0.5071517556528298,
+      "hd95_ell": 7.295417695600801,
+      "hom_far": 0.11164875042462863,
+      "cav_far": 0.11644576353878679
+    },
+    {
+      "cohort": "Xenium_Rep1",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.08007874795156342,
+      "f1_1p0ell": 0.33382887813571505,
+      "hd95_ell": 7.111601851727757,
+      "hom_far": 0.1396347952364316,
+      "cav_far": 0.05562367864693446
+    },
+    {
+      "cohort": "her2st",
+      "method": "DiST_raw",
+      "flagged_frac": 0.1929147611388836,
+      "f1_1p0ell": 0.5674656417865521,
+      "hd95_ell": 3.9577844754831575,
+      "hom_far": 0.16522135029952498,
+      "cav_far": 0.24412043463262068
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_Cal(DiST)",
+      "flagged_frac": 0.014164305949008499,
+      "f1_1p0ell": 0.08428606178545366,
+      "hd95_ell": 4.772966243321964,
+      "hom_far": 0.005,
+      "cav_far": 0.01875
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_Cal(SpaSEG)",
+      "flagged_frac": 0.026203966005665724,
+      "f1_1p0ell": 0.10612538719951137,
+      "hd95_ell": 1.706630567283975,
+      "hom_far": 0.0,
+      "cav_far": 0.021875
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_Cal(StarTrail)",
+      "flagged_frac": 0.010269121813031162,
+      "f1_1p0ell": 0.07897507897507898,
+      "hd95_ell": 2.899037367452985,
+      "hom_far": 0.0,
+      "cav_far": 0.021875
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_V8_Cluster_BH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_V8_Cont_eBH",
+      "flagged_frac": 0.0,
+      "f1_1p0ell": 0.0,
+      "hd95_ell": NaN,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_V8_TFCE_FWER",
+      "flagged_frac": 0.007436260623229462,
+      "f1_1p0ell": 0.04581447963800905,
+      "hd95_ell": 8.076092996116643,
+      "hom_far": 0.0,
+      "cav_far": 0.0
+    },
+    {
+      "cohort": "her2st",
+      "method": "HiBSO_V8_Z_top8",
+      "flagged_frac": 0.0839876232797214,
+      "f1_1p0ell": 0.4759613812875134,
+      "hd95_ell": 4.101676965810915,
+      "hom_far": 0.0507721249612282,
+      "cav_far": 0.09707276003594689
+    },
+    {
+      "cohort": "her2st",
+      "method": "SpaSEG_raw",
+      "flagged_frac": 0.22280014783276939,
+      "f1_1p0ell": 0.6808173066720111,
+      "hd95_ell": 2.9781262609721337,
+      "hom_far": 0.1290116412572423,
+      "cav_far": 0.23624562619316608
+    },
+    {
+      "cohort": "her2st",
+      "method": "StarTrail_raw_top8",
+      "flagged_frac": 0.0815270803264091,
+      "f1_1p0ell": 0.4658029367432538,
+      "hd95_ell": 3.648339517013692,
+      "hom_far": 0.060831859469764916,
+      "cav_far": 0.0895585888473069
+    }
+  ]
+}
